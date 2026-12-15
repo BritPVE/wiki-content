@@ -164,11 +164,11 @@ These only work if you have picked the matching **[Prestige Perk](/wiki/prestige
 
 ## Skill Tree Abilities
 
-This only works if you have selected the **Orbital Strike** skill from the Combat skill tree and have an available slot on your hotbar.
+The **Orbital Strike** skill must be unlocked from the Combat skill tree before you can use the `/strike` command.
 
 | Command | Description |
 |----------|-------------|
-| `/strike` | Spawns a **flare** in your hotbar. Throw the flare and the strike lands on that position. |
+| `/strike` | Spawns a **flare** in your hotbar. Throw the flare to designate the target location for the orbital strike. |
 
 > 💡 **Orbital Strike Tip**
 >
