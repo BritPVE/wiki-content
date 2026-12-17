@@ -19,9 +19,9 @@ All worlds are part of the same server network, and you can switch between them 
 | World | What it's for |
 |---|---|
 | **HUB** | Central meeting point: player shops, the market, and the portals to the Raid Worlds |
-| **World 1-15** | The normal worlds. Pick one to build your base in |
-| **Mining World 1-3** | Smaller maps with **no building and no monuments**. Because nothing takes up spawn space, ore nodes and trees spawn far more densely. The recommended place to farm nodes and trees |
-| **Raid World 1-5** | Raidable bases, Dungeons and six Bradley islands (**Brad 1-6**) each |
+| **World 1-10** | The normal worlds. Pick one to build your base in |
+| **Mining World** | Smaller map with **no building and no monuments**. Because nothing takes up spawn space, ore nodes and trees spawn far more densely. The recommended place to farm nodes and trees |
+| **Raid World 1-4** | Raidable bases, Dungeons and six Bradley islands (**Brad 1-6**) each |
 
 ### The HUB
 

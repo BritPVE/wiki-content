@@ -164,7 +164,11 @@ These only work if you have picked the matching **[Prestige Perk](/wiki/prestige
 
 ## Skill Tree Abilities
 
-The **Orbital Strike** skill from the Combat tree is not triggered by a command. Once unlocked, the skill spawns a **flare** in your hotbar. Throw the flare and the strike lands on that position.
+The **Orbital Strike** skill must be unlocked from the Combat skill tree before you can use the `/strike` command.
+
+| Command | Description |
+|----------|-------------|
+| `/strike` | Spawns a **flare** in your hotbar. Throw the flare to designate the target location for the orbital strike. |
 
 > 💡 **Orbital Strike Tip**
 >
