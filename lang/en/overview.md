@@ -1,4 +1,4 @@
-# Welcome to Brits PvE Worlds
+# Brits PvE Worlds
 
 Welcome to the official community guide for **Brits PvE Worlds**.
 
@@ -6,14 +6,36 @@ Whether you're joining the server for the first time or you're a long-time veter
 
 You'll find step-by-step guides, tips, and reference pages covering everything from getting started to end-game content.
 
----
+## New to the Server?
+
+Get started here, we recommend reading these pages in this order:
+
+1. [Beginner Guide](/wiki/beginner-guide)
+2. [Commands](/wiki/commands)
+3. [Progression & Levels](/wiki/progression-levels)
+4. [Skills](/wiki/skills)
+5. [Quests](/wiki/quests)
+
+From there, feel free to explore the rest of the wiki to learn more!
+
+## What Makes Brits PvE Worlds Unique?
+
+Brits PvE Worlds offers a heavily customized Rust experience featuring:
+
+- PvE-focused gameplay
+- RPG-style progression and prestige system
+- Loads of custom items and mechanics
+- Custom bosses and world events
+- A player-driven economy
+- Long-term progression across wipes
+- Frequent updates and new content
 
 ## What You'll Find
 
 This wiki covers topics such as:
 
 - [Getting started](/wiki/beginner-guide) and beginner progression
-- [Skills](/wiki/skills) and [levelling](/wiki/progression-levels)
+- [Skills](/wiki/skills) and [leveling](/wiki/progression-levels)
 - [Quests](/wiki/quests) and progression paths
 - [RP farming methods](/wiki/best-rp-methods) and [Player Shops](/wiki/player-shops)
 - [Virtual Quarries](/wiki/virtual-quarry)
@@ -24,22 +46,6 @@ This wiki covers topics such as:
 - [Commands](/wiki/commands) and useful server features
 
 The wiki also has two tools outside the guides: the **[Item Drops](/loot-tables)** page (where every legendary and food item can drop, generated from the server's loot tables) and the **[XP Calculator](/xp-calculator)**.
-
----
-
-## What Makes Brits PvE Worlds Unique?
-
-Brits PvE Worlds offers a heavily customized Rust experience featuring:
-
-- PvE-focused gameplay with optional PvP areas
-- RPG-style progression and Prestige system
-- Hundreds of custom items and mechanics
-- Custom bosses and world events
-- A player-driven economy
-- Long-term progression across wipes
-- Frequent updates and new content
-
----
 
 > 💡 **Wipe Schedule**
 >
@@ -54,20 +60,8 @@ Brits PvE Worlds offers a heavily customized Rust experience featuring:
 
 ---
 
-> ⚠ **Please Note**
+> ⚠ **Important Notice**
+> 
+> This wiki is maintained and updated by the community. While we strive to keep everything accurate, some mechanics may change after server updates.
 >
-> This wiki is maintained by the community and updated regularly as the server evolves. While we strive to keep everything accurate, some mechanics may change after server updates. Spotted something wrong or missing? See the **[Contribute](/contribute/contribute)** page.
-
----
-
-## Where to Start
-
-If you're new to the server, we recommend reading the pages in this order:
-
-1. [Beginner Guide](/wiki/beginner-guide)
-2. [Commands](/wiki/commands)
-3. [Progression & Levels](/wiki/progression-levels)
-4. [Skills](/wiki/skills)
-5. [Quests](/wiki/quests)
-
-From there, you can explore the rest of the wiki based on your preferred playstyle.
+> Have you spotted something wrong or missing? See the **[Contribute](/contribute/contribute)** page.
